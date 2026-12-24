@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小视频墨鱼丸_短视频墨鱼丸教程_潮汕墨鱼丸做法</title>
+<meta name="description" content="小视频墨鱼丸专注潮汕墨鱼丸短视频内容与品牌故事，分享弹牙墨鱼丸的做法、吃法、探店与幕后制作，带你认识一颗会弹牙的小视频墨鱼丸。">
+<meta name="keywords" content="小视频墨鱼丸,墨鱼丸,潮汕墨鱼丸,墨鱼丸做法,短视频美食">
+<meta name="author" content="小视频墨鱼丸">
+<meta property="og:title" content="小视频墨鱼丸_短视频墨鱼丸教程_潮汕墨鱼丸做法">
+<meta property="og:description" content="小视频墨鱼丸：用短视频记录潮汕墨鱼丸的弹牙秘密，做法、吃法、探店与幕后制作一站看全。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.xiaoshipinmoyuwan.example/">
+<style>
+:root{
+  --ink:#14202b;
+  --ink-2:#3c4c5a;
+  --ink-3:#6b7b8a;
+  --brand:#0b6e8f;
+  --brand-2:#12a4a8;
+  --brand-3:#e8f6f8;
+  --accent:#f07b3f;
+  --accent-2:#ffd7a8;
+  --line:#dbe6ea;
+  --bg:#f5f9fa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(14,48,64,.09);
+  --shadow-lg:0 18px 50px rgba(14,48,64,.16);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:800;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,5vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:clamp(1.4rem,2.6vw,2.4rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand);background:var(--brand-3);border-radius:999px;
+  padding:.28em 1em;margin-bottom:.9em;text-transform:uppercase;
+}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1.5vw,1.1rem)}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.12rem;
+  letter-spacing:.02em;color:var(--ink);text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:800;
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  color:var(--ink-2);font-size:.94rem;font-weight:600;padding:.45rem .75rem;border-radius:10px;
+  transition:background .2s,color .2s;text-decoration:none;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:12px;
+  width:44px;height:44px;cursor:pointer;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:12px;right:12px;height:2px;background:var(--ink);
+  border-radius:2px;transition:transform .25s,opacity .2s;
+}
+.nav-toggle span:nth-child(1){top:15px}
+.nav-toggle span:nth-child(2){top:21px}
+.nav-toggle span:nth-child(3){top:27px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 480px at 82% -10%,rgba(18,164,168,.20),transparent 62%),
+    radial-gradient(700px 400px at 6% 110%,rgba(240,123,63,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(1.5rem,4vw,3.4rem);
+  align-items:center;padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero h1 .hl{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.4rem 0 1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(11,110,143,.35);outline-offset:2px}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(11,110,143,.28)}
+.btn-primary:hover{box-shadow:0 14px 30px rgba(11,110,143,.36)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#bfdde4}
+.btn-ghost:hover{background:var(--brand-3)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:.4rem}
+.stat b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:6px solid #fff;background:#eaf3f5;transform:rotate(-1.2deg);
+}
+.hero-visual .badge{
+  position:absolute;left:-.6rem;bottom:1.4rem;background:#fff;border-radius:16px;
+  box-shadow:var(--shadow);padding:.7rem 1rem;display:flex;align-items:center;gap:.6rem;
+  font-size:.85rem;font-weight:700;color:var(--ink);
+}
+.hero-visual .badge .dot{width:9px;height:9px;border-radius:50%;background:#25c281;box-shadow:0 0 0 4px rgba(37,194,129,.18)}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:clamp(1rem,2vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfdde4}
+.card .thumb{position:relative;background:#e9f2f4;aspect-ratio:16/10;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .tag{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.75rem;font-weight:800;padding:.22em .8em;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem;font-size:1.05rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;font-size:.82rem;color:var(--ink-3)}
+.icon-btn{
+  background:var(--brand-3);border:1px solid #cfe7ec;color:var(--brand);border-radius:999px;
+  padding:.3rem .85rem;font-size:.8rem;font-weight:700;cursor:pointer;transition:background .2s,color .2s,transform .15s;
+}
+.icon-btn:hover{background:var(--brand);color:#fff}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.icon-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.pop{animation:pop .35s ease}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.16)}100%{transform:scale(1)}}
+
+/* ---------- filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:#bfdde4;color:var(--brand)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;min-width:230px;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:.9rem;color:var(--ink);width:100%;font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .95rem;
+  font-size:.82rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:#0a5c78}
+.empty-note{display:none;color:var(--ink-3);font-size:.92rem;padding:1rem 0}
+.empty-note.show{display:block}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.step h3{font-size:1rem;margin-top:.6rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- split section ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split.reverse{direction:rtl}
+.split.reverse > *{direction:ltr}
+.media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:6px solid #fff}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{
+  position:relative;padding-left:2rem;margin-bottom:.85rem;color:var(--ink-2);
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand-3);color:var(--brand);display:grid;place-items:center;font-size:.72rem;font-weight:900;
+}
+.quote{
+  border-left:4px solid var(--brand-2);background:var(--brand-3);border-radius:0 14px 14px 0;
+  padding:1rem 1.2rem;color:var(--ink-2);font-size:.95rem;margin:1.2rem 0 0;
+}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.75rem}
+.accordion{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.accordion[open]{border-color:#bfdde4;box-shadow:var(--shadow)}
+.accordion summary{
+  list-style:none;cursor:pointer;padding:1rem 1.2rem;font-weight:700;font-size:1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.accordion summary::-webkit-details-marker{display:none}
+.accordion summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .2s;
+}
+.accordion[open] summary::after{transform:rotate(45deg)}
+.accordion summary:hover{background:#f8fcfd}
+.accordion summary:focus-visible{outline:2px solid var(--brand);outline-offset:-3px}
+.accordion .content{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+
+/* ---------- cta band ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#0b4f68,#0b6e8f 45%,#12a4a8);
+  color:#eaf7fa;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#cfeaf1;margin-bottom:0}
+.cta-form{display:flex;gap:.55rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;border:0;border-radius:999px;padding:.8rem 1.1rem;font-size:.92rem;font-family:inherit;
+  outline:2px solid transparent;transition:outline .2s;
+}
+.cta-form input:focus{outline:2px solid var(--accent-2)}
+.cta-form button{
+  border:0;border-radius:999px;padding:.8rem 1.5rem;font-weight:800;font-size:.92rem;cursor:pointer;
+  background:var(--accent);color:#fff;transition:background .2s,transform .18s;
+}
+.cta-form button:hover{background:#e06a2c;transform:translateY(-2px)}
+.form-msg{font-size:.85rem;color:var(--accent-2);margin-top:.6rem;min-height:1.2em}
+
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#102a36;color:#fff;padding:.75rem 1.4rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  z-index:200;box-shadow:0 12px 34px rgba(0,0,0,.28);opacity:0;transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .3s;
+  pointer-events:none;white-space:nowrap;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid #cfe7ec;background:#fff;color:var(--brand);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+  z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+.to-top:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#0d2531;color:#b9d2da;padding:clamp(2rem,4vw,3.2rem) 0 1.6rem;margin-top:clamp(1.5rem,4vw,3rem);
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.04em}
+.site-footer a{color:#b9d2da;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem}
+.footer-brand p{font-size:.88rem;color:#8fb0bb;max-width:26rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#7f9ea9;
+}
+.footer-mark{display:inline-flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;margin-bottom:.8rem}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:2}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;padding:.6rem .9rem 1rem;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(14,48,64,.12);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .header-inner{position:relative}
+  .grid-3,.grid-2,.steps,.split,.footer-grid{grid-template-columns:1fr}
+  .split.reverse{direction:ltr}
+  .search-box{margin-left:0;width:100%;min-width:0}
+  .hero-stats{gap:1.1rem}
+  .stat b{font-size:1.2rem}
+  .hero-visual .badge{left:.4rem;bottom:.8rem;font-size:.78rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"小视频墨鱼丸",
+      "url":"https://www.xiaoshipinmoyuwan.example/",
+      "inLanguage":"zh-CN",
+      "description":"小视频墨鱼丸：以短视频记录潮汕墨鱼丸的选料、捶打、成型与日常吃法，分享可复刻的做法与品牌故事。"
+    },
+    {
+      "@type":"Brand",
+      "name":"小视频墨鱼丸",
+      "slogan":"一颗会弹牙的墨鱼丸，一段看得见的短视频",
+      "description":"专注潮汕墨鱼丸短视频内容与手工墨鱼丸品牌，提供做法教程、吃法灵感与门店实录。",
+      "address":{"@type":"PostalAddress","addressRegion":"广东","addressLocality":"潮州","addressCountry":"CN"}},
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"小视频墨鱼丸的墨鱼丸为什么能这么弹？","acceptedAnswer":{"@type":"Answer","text":"关键在于新鲜墨鱼肉的捶打起胶、低温搅拌与精准控温定型，小视频墨鱼丸把这些步骤都拍成了可复刻的短视频。"}},
+        {"@type":"Question","name":"在家能做短视频里同款墨鱼丸吗？","acceptedAnswer":{"@type":"Answer","text":"可以。准备新鲜墨鱼柳、冰水与少量淀粉，按短视频中的捶打与摔打节奏操作，家庭小锅也能做出弹牙口感。"}},
+        {"@type":"Question","name":"小视频墨鱼丸适合哪些吃法？","acceptedAnswer":{"@type":"Answer","text":"清汤、火锅、空气炸锅、串烧、煮面、凉拌都适配，短视频里会按场景给出具体火候与时间。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小视频墨鱼丸 首页">
+      <span class="mark" aria-hidden="true">墨丸</span>
+      <span>小视频墨鱼丸</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="打开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#story">品牌故事</a>
+      <a href="#works">短视频作品</a>
+      <a href="#howto">做法拆解</a>
+      <a href="#eat">吃法与场景</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">潮汕手工 · 短视频记录</span>
+        <h1 id="heroTitle">小视频墨鱼丸：<span class="hl">一颗弹牙</span>的墨鱼丸，一段看得见的短视频</h1>
+        <p class="lead">小视频墨鱼丸用镜头把潮汕墨鱼丸的每一步都拍清楚：从渔港直采的墨鱼柳，到低温捶打出胶，再到沸水定型的三十秒。每一支小视频墨鱼丸教程，都力求让你在家复刻出会“回弹”的一口鲜。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">观看墨鱼丸短视频</a>
+          <a class="btn btn-ghost" href="#howto">查看做法拆解</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>196</b><span>支墨鱼丸短视频</span></div>
+          <div class="stat"><b>4.8/5</b><span>用户口感评分</span></div>
+          <div class="stat"><b>12道</b><span>打浆温控工序</span></div>
+          <div class="stat"><b>0添加</b><span>海味用盐提鲜</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1000&q=70" width="960" height="620" alt="小视频墨鱼丸短视频拍摄现场：厨师在案板上处理新鲜墨鱼柳，准备手工打浆做墨鱼丸" loading="eager">
+        </div>
+        <div class="badge"><span class="dot" aria-hidden="true"></span>正在更新：墨鱼丸空气炸锅第一版</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="storyTitle">为什么我们选择用短视频讲墨鱼丸</h2>
+        <p class="lead">小视频墨鱼丸诞生于一次很笨的尝试：把一颗墨鱼丸丢进清汤，看它会不会沉下去。那支视频只有四十六秒，却让很多人第一次知道，原来好墨鱼丸的标准是“落水即浮，夹起回弹”。此后我们把墨鱼丸的做法、火候与吃法，全部拆成一支支小视频墨鱼丸短教程。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <span class="tag">原料</span>
+            <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="小视频墨鱼丸品牌故事配图：清晨渔港的鲜墨鱼，用于制作潮汕墨鱼丸的原料分拣" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>只挑当日墨鱼柳</h3>
+            <p>凌晨四点的渔港是我们第一台机位。墨鱼丸是否弹牙，七成看原料；鱼体发亮、筋膜完整，才有资格进入小视频墨鱼丸的案板。</p>
+            <div class="card-foot"><span>原料篇 · 6 支</span><a href="#works">查看</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <span class="tag">工序</span>
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="小视频墨鱼丸工序记录：厨师用木槌反复捶打墨鱼肉，展示墨鱼丸起胶的瞬间" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>把捶打拍成慢镜头</h3>
+            <p>木槌落下的节奏、肉浆变亮变黏的时刻，我们放慢到四分之一速。小视频墨鱼丸相信，手感是可以被看见的。</p>
+            <div class="card-foot"><span>工序篇 · 9 支</span><a href="#howto">查看</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <span class="tag">吃法</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="小视频墨鱼丸吃法短视频画面：清汤中翻滚的墨鱼丸与葱花，汤面清亮" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>从清汤到串烧</h3>
+            <p>同一颗墨鱼丸，在清汤、火锅、空气炸锅与炭火上会有全然不同的表情。我们把这些变化剪成一条条食谱短片。</p>
+            <div class="card-foot"><span>吃法篇 · 11 支</span><a href="#eat">查看</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works + filter/search -->
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">短视频作品</span>
+        <h2 id="worksTitle">本期小视频墨鱼丸精选：可复刻的 6 支片子</h2>
+        <p class="lead">按主题筛选，或直接搜索关键词。每一支片子都标注了时长、难度与要点，看完再去厨房，成功率会高很多。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="origin" aria-pressed="false">选料</button>
+        <button class="chip" data-filter="craft" aria-pressed="false">工序</button>
+        <button class="chip" data-filter="dish" aria-pressed="false">吃法</button>
+        <div class="search-box">
+          <input type="search" id="videoSearch" placeholder="搜索：打浆 / 火锅 / 空气炸锅" aria-label="搜索墨鱼丸短视频" />
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="videoGrid">
+        <article class="card" data-cat="origin" data-key="选料 墨鱼柳 渔港 新鲜">
+          <div class="thumb">
+            <span class="tag">选料</span>
+            <img src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="小视频墨鱼丸选料短视频：案板上的墨鱼柳，色泽透亮、筋膜完整" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>三秒看懂墨鱼柳新不新</h3>
+            <p>光泽、弹性、气味三条判断法，配一段渔港实拍。看完你就知道，为什么小视频墨鱼丸坚持当日现打。</p>
+            <div class="card-foot">
+              <span>02:14 · 入门</span>
+              <button class="icon-btn like-btn" type="button" data-count="128">♡ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-key="捶打 起胶 慢镜头 墨鱼丸做法">
+          <div class="thumb">
+            <span class="tag">工序</span>
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="小视频墨鱼丸工序短视频：厨师切配墨鱼肉并准备冰水，用于低温打浆" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>捶打十二分钟发生了什么</h3>
+            <p>以慢镜头呈现肉浆从松散到上劲的全过程，并给出木槌落点与力度节奏，是墨鱼丸做法里最关键的一课。</p>
+            <div class="card-foot">
+              <span>03:41 · 进阶</span>
+              <button class="icon-btn like-btn" type="button" data-count="246">♡ 246</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-key="低温 定型 水温 挤丸">
+          <div class="thumb">
+            <span class="tag">工序</span>
+            <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="小视频墨鱼丸定型短视频：用虎口挤出圆润墨鱼丸，落入微沸的水中" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>水温就定在八十度</h3>
+            <p>冷水下丸、微沸定型、冰水过凉，三段控温决定弹牙度。这支小视频墨鱼丸教程附了温度计读数特写。</p>
+            <div class="card-foot">
+              <span>01:58 · 入门</span>
+              <button class="icon-btn like-btn" type="button" data-count="173">♡ 173</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dish" data-key="清汤 墨鱼丸 汤 葱花">
+          <div class="thumb">
+            <span class="tag">吃法</span>
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="小视频墨鱼丸清汤吃法短视频：一碗清汤墨鱼丸，撒上葱花与白胡椒" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>清汤才是墨鱼丸的家常答案</h3>
+            <p>只放姜丝、盐和白胡椒，让墨鱼丸的鲜味自己说话。四分钟上桌，适合工作日晚饭。</p>
+            <div class="card-foot">
+              <span>04:06 · 入门</span>
+              <button class="icon-btn like-btn" type="button" data-count="312">♡ 312</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dish" data-key="空气炸锅 串烧 零食 表皮酥">
+          <div class="thumb">
+            <span class="tag">吃法</span>
+            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="小视频墨鱼丸空气炸锅吃法短视频：竹签串起的墨鱼丸表面微焦，散落椒盐" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>空气炸锅版：表皮起酥的墨鱼丸</h3>
+            <p>一百八十度八分钟，中途翻面，刷一层薄油。作为追剧零食，它比想象中更解馋。</p>
+            <div class="card-foot">
+              <span>02:47 · 入门</span>
+              <button class="icon-btn like-btn" type="button" data-count="205">♡ 205</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dish" data-key="火锅 蘸料 沙茶 墨鱼丸">
+          <div class="thumb">
+            <span class="tag">吃法</span>
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="小视频墨鱼丸火锅吃法短视频：锅中墨鱼丸与青菜一同翻滚，旁边放着沙茶蘸料" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>火锅里的墨鱼丸，别煮过头</h3>
+            <p>浮起后再煮二十秒即可。蘸沙茶加一勺蒜泥，是小视频墨鱼丸团队公认的最佳搭配。</p>
+            <div class="card-foot">
+              <span>03:12 · 入门</span>
+              <button class="icon-btn like-btn" type="button" data-count="268">♡ 268</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的小视频墨鱼丸作品，换个关键词试试，比如“火锅”“打浆”“空气炸锅”。</p>
+    </div>
+  </section>
+
+  <!-- How to -->
+  <section class="section" id="howto" aria-labelledby="howtoTitle" style="background:linear-gradient(180deg,#ffffff,#f0f7f9);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">做法拆解</span>
+        <h2 id="howtoTitle">四步走完一颗墨鱼丸的短视频路线</h2>
+        <p class="lead">小视频墨鱼丸把配方拆成四段，每段都对应一支短视频。跟着节奏走，家庭厨房也能做出有回弹的口感。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选与净</h3>
+          <p>取当日墨鱼柳，去膜去筋膜，用厨房纸吸干水分。水分越少，后续起胶越稳。</p>
+        </div>
+        <div class="step">
+          <h3>捶与打</h3>
+          <p>木槌捶打至发黏，分次加入冰水与少量淀粉，全程低温搅拌，避免破胶。</p>
+        </div>
+        <div class="step">
+          <h3>挤与定</h3>
+          <p>虎口挤出圆丸，落入八十度水中定型，浮起后冰水过凉，锁住弹性。</p>
+        </div>
+        <div class="step">
+          <h3>拍与写</h3>
+          <p>把过程拍成短视频，记下你自己的时间与温度，下一次就有了可复刻的配方。</p>
+        </div>
+      </div>
+      <p class="quote">小视频墨鱼丸拍摄守则：不加速关键工序，不裁剪失败镜头，把温度、时间、手感都留在画面里。</p>
+    </div>
+  </section>
+
+  <!-- Eat -->
+  <section class="section" id="eat" aria-labelledby="eatTitle">
+    <div class="wrap split">
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=70" width="960" height="700" alt="小视频墨鱼丸吃法场景：家庭餐桌上盛着墨鱼丸汤与蘸料碟，热气升起" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">吃法与场景</span>
+        <h2 id="eatTitle">一颗墨鱼丸，六种日常上场方式</h2>
+        <p class="lead">小视频墨鱼丸的用户最常问的不是配方，而是“今天怎么吃”。所以我们按场景整理出六种用法，每一种都配了对应短视频。</p>
+        <ul class="checklist">
+          <li><strong>清汤快手汤：</strong>姜丝、盐、白胡椒，四分钟出锅，适合加班后的晚饭。</li>
+          <li><strong>火锅涮煮：</strong>浮起后再煮二十秒，蘸沙茶加蒜泥，口感最弹。</li>
+          <li><strong>空气炸锅零食：</strong>一百八十度八分钟，中途翻面，表皮微酥。</li>
+          <li><strong>煮面加料：</strong>与面同煮，汤头会自然变鲜，不需要额外味精。</li>
+          <li><strong>串烧烤物：</strong>刷薄油与椒盐，炭火两面各一分钟。</li>
+          <li><strong>凉拌小菜：</strong>冰镇后切半，拌香醋、香菜与小米椒。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于小视频墨鱼丸的常见问答</h2>
+        <p class="lead">我们把评论区问得最多的问题收在这里，也欢迎回到短视频下方继续提问。</p>
+      </div>
+      <div class="faq">
+        <details class="accordion" open>
+          <summary>小视频墨鱼丸的墨鱼丸为什么能这么弹？</summary>
+          <div class="content">弹性来自三步：新鲜墨鱼柳的天然蛋白、捶打形成的胶质感、以及八十度水温定型。小视频墨鱼丸把这些步骤拍成慢镜头，方便你对照自己的手法调整。</div>
+        </details>
+        <details class="accordion">
+          <summary>在家能做短视频里同款墨鱼丸吗？</summary>
+          <div class="content">可以。准备墨鱼柳、冰水、少量淀粉与盐，注意全程低温、分次加冰水，捶打到肉浆发亮再挤丸。家庭小锅同样能定型，只是数量少一些。</div>
+        </details>
+        <details class="accordion">
+          <summary>墨鱼丸可以冷冻保存多久？</summary>
+          <div class="content">定型过凉后沥干，分袋冷冻可保存约三十天。复热时建议直接入汤或蒸制，避免反复解冻影响弹性。</div>
+        </details>
+        <details class="accordion">
+          <summary>为什么我的墨鱼丸下锅会散？</summary>
+          <div class="content">多数情况是打浆不足或水温过高。先确认肉浆是否已起胶，再让水保持微沸而非翻滚状态，就能明显改善。</div>
+        </details>
+        <details class="accordion">
+          <summary>小视频墨鱼丸更新频率是怎样的？</summary>
+          <div class="content">每周三支左右，通常集中在选料与吃法。工序类短片制作周期更长，但会尽量把细节拍全。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">订阅小视频墨鱼丸更新</h2>
+          <p>留下邮箱，新片上线时我们会告诉你。也欢迎把你在家做墨鱼丸的短视频投给我们，被选中的作品会在品牌频道里署名展示。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subscribeForm" novalidate>
+            <input type="email" id="emailInput" placeholder="你的邮箱地址" aria-label="邮箱地址" />
+            <button type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="footer-mark">小视频墨鱼丸</span>
+        <p>用短视频记录一颗墨鱼丸的来路：选料、捶打、定型、上桌，每一步都值得被看见。小视频墨鱼丸，带你把潮汕海味拍进日常。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#works">短视频作品</a></li>
+          <li><a href="#howto">做法拆解</a></li>
+          <li><a href="#eat">吃法与场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#works">墨鱼丸做法</a></li>
+          <li><a href="#works">潮汕墨鱼丸</a></li>
+          <li><a href="#howto">墨鱼丸打浆</a></li>
+          <li><a href="#faq">墨鱼丸保存</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <ul>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#join">短视频投稿</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小视频墨鱼丸 · 潮汕手工墨鱼丸短视频品牌</span>
+      <span>内容以短视频形式记录，图文仅作品牌说明之用</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 标签筛选 + 搜索 ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#videoGrid .card'));
+  var searchInput = document.getElementById('videoSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.key || '') + ' ' + card.textContent;
+      var keyOK = keyword === '' || text.toLowerCase().indexOf(keyword) !== -1;
+      var show = catOK && keyOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(keyword){
+      var count = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      toast(count ? '找到 ' + count + ' 支相关短视频' : '未找到匹配内容，换个关键词试试');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ keyword=''; applyFilter(); }
+  });
+
+  /* ---- 点赞 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var on = btn.classList.toggle('on');
+      var now = on ? base + 1 : base;
+      btn.textContent = (on ? '♥ ' : '♡ ') + now;
+      btn.classList.add('pop');
+      setTimeout(function(){ btn.classList.remove('pop'); }, 360);
+      toast(on ? '已点赞，感谢支持小视频墨鱼丸' : '已取消点赞');
+    });
+  });
+
+  /* ---- 订阅表单 ---- */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!v){
+      formMsg.textContent = '请先填写邮箱地址。';
+      emailInput.focus();
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent = '邮箱格式看起来不太对，请再检查一下。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，新片上线我们会通知你。';
+    emailInput.value = '';
+    toast('已订阅小视频墨鱼丸更新');
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
